@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-
+import 'favorites_screen.dart';
 import '../models/category.dart';
 import '../services/meal_api_service.dart';
 import '../widgets/category_card.dart';
@@ -62,6 +62,17 @@ class _CategoriesScreenState extends State<CategoriesScreen> {
           IconButton(
             icon: const Icon(Icons.shuffle),
             onPressed: openRandom,
+          ),
+          IconButton(
+            icon: const Icon(Icons.star),
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (_) => FavoritesScreen(), // FIXED
+                ),
+              );
+            },
           ),
         ],
       ),

@@ -87,6 +87,9 @@ class _MealsByCategoryScreenState extends State<MealsByCategoryScreen> {
                           ),
                         );
                       },
+                      onToggleFavorite: () {
+                        setState(() {});
+                      },
                     ),
                   ),
           ),
