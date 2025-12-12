@@ -21,7 +21,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: "Recipes App",
       debugShowCheckedModeBanner: false,
-      navigatorKey: navigatorKey,   
+       
       theme: ThemeData(
         primarySwatch: Colors.orange,
         useMaterial3: true,
